@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Ahmad",
+    "surname": "Ahmadov",
+    "id": 1,
+    "email": "qqq@gmail.com",
+    "age": 21
+  },
+ {
+    "name": "Muhammad",
+    "surname": "Muhammodov",
+    "id": 2,
+    "email": "www@gmail.com",
+    "age": 22
+  }
+]
